@@ -21,6 +21,6 @@ void editContact(AddressBook *addressBook);
 void deleteContact(AddressBook *addressBook);
 void listContacts(AddressBook *addressBook);
 void initialize(AddressBook *addressBook);
-void saveContactsToFile(AddressBook *AddressBook);
+void saveContactsToFile(AddressBook *addressBook);
 
 #endif

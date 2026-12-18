@@ -1,11 +1,12 @@
 #include <stdio.h>
 #include "contact.h"
+#include "file.h"
 
 int main() {
     int choice;
     AddressBook addressBook;
     addressBook.contactCount = 0; // Initialize contact count to 0
- //   initialize(&addressBook); Initialize the address book
+    initialize(&addressBook); // Initialize the address book
 
     do {
         printf("\nAddress Book Menu:\n");
@@ -36,7 +37,7 @@ int main() {
                 break;
             case 6:
                 printf("Saving and Exiting...\n");
-                //saveContactsToFile(&addressBook);
+                saveContactsToFile(&addressBook);
                 break;
             default:
                 printf("Invalid choice. Please try again.\n");
@@ -45,3 +46,6 @@ int main() {
     
        return 0;
 }
+
+// what is mean by AddressBook project 
+// -->> it is a Application developed by c and with command line interfaces.
